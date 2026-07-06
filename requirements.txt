@@ -1,0 +1,8 @@
+torch>=2.1.0
+transformers>=4.41.0
+accelerate>=0.30.0
+fastapi>=0.110.0
+uvicorn>=0.27.0
+sentencepiece
+safetensors
+einops
